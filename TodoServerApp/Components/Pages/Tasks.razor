@@ -64,11 +64,3 @@
         tasks = await data.GetAllAsync();
     }
 }
-
-    }
-    async Task DeleteTask(int id)
-    {
-        await data.DeleteAsync(id);
-        tasks = await data.GetAllAsync();
-    }
-}
